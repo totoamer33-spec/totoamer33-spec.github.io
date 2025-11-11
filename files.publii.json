@@ -1,0 +1,192 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "236c01b63316f7c665632bdf754eceee"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "fe2dbf503133f5d9001ff471d1b1cbbc"
+    },
+    {
+        "path": "best-online-quran-teaching-websites-a-comprehensive-guide-to-finding-trusted-platforms",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/best-online-quran-teaching-websites-a-comprehensive-guide-to-finding-trusted-platforms/index.html",
+        "type": "file",
+        "md5": "f407e0b58bb57cadc704ed458c0ec5ca"
+    },
+    {
+        "path": "best-online-quran-teaching-websites-discover-the-top-platforms-for-authentic-quran-learning",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/best-online-quran-teaching-websites-discover-the-top-platforms-for-authentic-quran-learning/index.html",
+        "type": "file",
+        "md5": "a2a18c37ba71195d3dddf2b93de64760"
+    },
+    {
+        "path": "best-online-quran-teaching-websites-your-ultimate-guide-to-trusted-quran-learning-platforms",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/best-online-quran-teaching-websites-your-ultimate-guide-to-trusted-quran-learning-platforms/index.html",
+        "type": "file",
+        "md5": "3ab32ddce31e41a72bef2116929eb251"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "14fd969d25a43719733c8057e3df47be"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "0e13d253ff4adbd7678d08362a664537"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "1c73099f6562206c8e11670907c96100"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/download-41.jfif",
+        "type": "file",
+        "md5": "9d22bffaded6093afc0dce8482eea17f"
+    },
+    {
+        "path": "online-quran-teacher-website-a-complete-guide-to-choosing-the-right-platform",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teacher-website-a-complete-guide-to-choosing-the-right-platform/index.html",
+        "type": "file",
+        "md5": "7a85253cdb898a9f5283812c6d163bc9"
+    },
+    {
+        "path": "online-quran-teacher-website-your-path-to-authentic-quran-learning-from-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teacher-website-your-path-to-authentic-quran-learning-from-home/index.html",
+        "type": "file",
+        "md5": "08b86e63eeb0f4a863ebf5c0f8f890e4"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "f77bfe797159a01b96b321f29948fe29"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "4c68d2e6d2f6a4264ba4bce04c8f60ce"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "f74fc22df69dddd69f04c8cbdbb26a14"
+    }
+]

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://totoamer33-spec.github.io/sitemap.xml
